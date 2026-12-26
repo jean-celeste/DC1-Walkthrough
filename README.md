@@ -53,7 +53,7 @@ I identified the target at **10.0.2.21** (VirtualBox NIC, MAC `08:00:27:0E:D5:BC
 I ran a full TCP port scan with service/version detection and OS fingerprinting:
 
 ```bash
-sudo nmap --privileged -A -p- -oN nmap.txt 10.0.2.21
+sudo nmap -A -p- -oN nmap.txt 10.0.2.21
 ```
 
 **Key results:**
